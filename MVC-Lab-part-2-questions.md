@@ -1,0 +1,5 @@
+1. Explain the Default route in an MVC application (controller/action/id).  Give an example controller name, action name and a parameter.The default route in an MVC application is the default way the controllers and actions are presented.  Controller could be Home, or some user defined value (HelloWorld).  The action could be Index, or Welcome.  The parameter is the Name and ID, for instance if I added Justin and the number 5 to the address it would display those values in the string.
+2. What are the default controller and action?  The default controller is "Home" and the default action is "Index."
+3. What are 2 different ways to reach action methods with two or more parameters?  Describe how you would use each?
+One way to reach the action methods is to change the routes on the routeconfig.cs page.  For instance I added the values name and ID as parameters in the route.  Now, those parameters appear in the query string in the address bar, as http://localhost:56080/HelloWorld/Welcome/Justin/5.  The other way is to create another controller, such as HelloWorld controller and edit the string that way.
+
