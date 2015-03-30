@@ -1,0 +1,1 @@
+I edited the index and welcome methods for the MVC project.  The instructions stated to add a string that could be changed by altering the parameters included in the address.  The string said a message "Hello x, numTimes is:.  Whatever name and number was typed into the address parameters was substituted into the string.
