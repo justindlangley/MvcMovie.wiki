@@ -1,0 +1,3 @@
+1.  What is a DBContext<Movie>?  Use C3 names "generics" and "collection."  DBContext is a collection class that, in this case, is used to store the class Movies.  The Movies class has properties ID, Title, Release Date, Price and Genre.  These are the values that could be queried from the database.
+
+2. What is the {get; set;} syntax and what does it do?  This syntax is related to the properties of classes.  When a property is assigned to a class, the get feature returns the value of the property (ID, Title,etc in this case) and the set feature assigns a new value to the property.
