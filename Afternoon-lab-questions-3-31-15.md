@@ -1,0 +1,3 @@
+1.  DB context found the database because I entered in the path that was found in the properties tab of the SQL database I created.  Iadded a new connection string besides the default string that already existed.  I added a new string with the local path of the database on my hard drive.
+2.  Connection strings are stored in the webconfig file.
+3.  The format of the connection string is a path of directories where the database file is stored. 
