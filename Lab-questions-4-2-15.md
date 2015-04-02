@@ -1,0 +1,3 @@
+1.  What is the method that creates the initial values in the database?  The seed method creates the initial values.
+2.  Why is it important to ensure that records are added only when they do not already exist?  When running AddorUpdate under the seed method, the computer is looking for unique identifiers for names of data.  So, if data already exists you will get an exception that there is more tha one value in the sequence.  The data must be unique in order for the program to understand it. 
+3.  The two methods that must be run in order to complete the migration are found on the migration.cs file, and are the Up() and Down() methods which either add the column being added, or drops the column if necessary.
