@@ -1,0 +1,3 @@
+1. when Movie movie = db.Movies.Find(id) is called, if the value is null the method returns HttpNotFound.
+2. After the Antio forgery token is validated, ActionResult DeleteConfirmed confirms the delete after the delete button is clicked.
+3.  [HttpPost, ActionName("Delete")] attribute ActionResult Delete Confirmed.  In this instance the actual name of the Delete method is DeleteConfirmed and it is assigned in the attribute with eh reference "Delete"
